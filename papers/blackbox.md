@@ -11,8 +11,14 @@ Treat the policy, or a few knobs around it, as a vector. Try perturbed copies, s
 - **Use it when:** Use it when (1) you only have a scalar, trajectory-level score such as success, success times time, or pass/fail, (2) the policy's log-probs are unavailable or expensive (diffusion, flow, action chunks, deterministic controllers, closed APIs), and (3) you can shrink the search to a small space: controller gains, impedance, a noise vector, a residual or last-layer head, a prompt. Pick BO for tens of expensive real trials over a few knobs.
 - **What changed in 2025–26:** The biggest change is scale: evolution strategies went from small networks to full-parameter fine-tuning of billion-parameter models, and Evolution Strategies at Scale (Qiu et al., Sep 2025, ICML 2026) used a population of 30 to beat grid-tuned PPO and GRPO on the Countdown reasoning task for all seven LLMs it tried (0.5B-8B), a language-model result with no robot experiments. EGGROLL (Nov 2025) made large populations cheap, reaching up to 91% of pure batch-inference throughput with low-rank perturbations. On robots the search space got smaller and smarter: the Golden Ticket (Mar 2026) searches for one fixed initial-noise vector for a frozen diffusion or flow policy and improved 46 of 51 simulated and real tasks, while ENPIRE (Jun 2026) has coding agents search over training recipes using real-robot rollouts. Black-box search is also used as a second stage after gradient training, as in EvolSAC and TD-ES.
 
-**50 entries**, newest first. ⭐ marks must-know work.
+**53 entries**, newest first. ⭐ marks must-know work.
 
+
+## November 2026
+
+- **[PyRUA-REAL](https://arxiv.org/abs/2611.06768)** (Wang et al., 2026-11-04) — Coding agents refine robot programs from real-world execution feedback, keeping interaction experience as persistent memory and reusable executable skills; evaluated on eight real-world tasks and 42 RoboDojo tasks.
+- **[Sequential Recovery Updates](https://arxiv.org/abs/2611.02555)** (Li et al., 2026-11-02) — Each update searches a feedback skill at a measured failure and admits it with an entry rule that rejects every state on protected successful trajectories; two updates add 62 recoveries over 192 withheld humanoid perturbations, losing no base successes.
+- **[Late Autumn](https://arxiv.org/abs/2611.02391)** (Tang et al., 2026-11-02) — LLM coding agents run scored autonomous-research campaigns that patch a general lifelong multi-robot planner for one warehouse; throughput rises by 22-60% and the gains hold on unseen seeds, as reviewable chains of scored commits.
 
 ## October 2026
 

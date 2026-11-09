@@ -11,8 +11,15 @@ Run the policy, let a person (or now a machine) step in where it goes wrong, and
 - **Use it when:** Use this family when you have a decent imitation policy (roughly 30% to 80% success) that fails in specific, repeatable places, and a person who can recognize and fix those failures. It is the default last-mile tool when you have no reward function, when the task is long-horizon or contact-rich, and when you want the policy to stay close to its pretrained behavior.
 - **What changed in 2025–26:** Over the last 12 months, the policy being corrected became a VLA: pi0/pi0.5-class models replace small BC-RNNs, and the loops are built as systems. SOP streams fleet corrections to a cloud learner, and HELP splits the human work between a teleoperator and a floor operator who together supervise twelve robots. Methods also get more out of each correction: FlowPRO trains on paired failed and corrected segments with a DPO-style loss, and FlowDAgger maps corrections into a frozen flow policy's noise space instead of retraining it. Machines increasingly take the intervener's role (UniIntervene, Skill-Space Shooting), and how and when a correction is collected is now studied directly (RaC's recover-then-correct rule, TimelyDAgger's takeover timing).
 
-**95 entries**, newest first. ⭐ marks must-know work.
+**99 entries**, newest first. ⭐ marks must-know work.
 
+
+## November 2026
+
+- **[Q-OIL](https://arxiv.org/abs/2611.08576)** (Teegavarapu et al., 2026-11-05) — Progress-based model of when real people intervene, plus RL that adds optimistic bonuses to intervention transitions with decoupled critics; 10-50% higher success than baselines in simulation and on real robots, and improves pretrained VLAs on two bimanual tasks.
+- **[OopsieRecover](https://arxiv.org/abs/2611.08462)** (Bahety et al., 2026-11-05) — Abduction infers the intent behind a handful of corrective demonstrations and encodes it as spatial representations and conditional costs that steer a VLA away from undesirable actions; corrections generalize across six tasks with object, scene and task variations.
+- **[PHIL](https://arxiv.org/abs/2611.05667)** (Jiang et al., 2026-11-03) — Operators preview a policy's predicted motion in XR and intervene before mistakes; rejected predictions paired with the corrections drive preference post-training, reaching 70.3% mean success versus 44.0% for HG-DAgger (diffusion policy) and 76.9% versus 57.8% (X-VLA).
+- **[Exoskeleton RSI](https://arxiv.org/abs/2611.01581)** (Ma et al., 2026-11-01) — An LLM agent writes exoskeleton assistance policies as control code and revises them from user feedback, movement performance and muscle activation; after one refinement, biceps and triceps activation fall 29.4% and 35.2% relative to no exoskeleton.
 
 ## October 2026
 

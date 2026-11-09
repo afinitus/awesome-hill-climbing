@@ -11,8 +11,15 @@ Keep the supervised imitation loss, but decide which actions (or which demos) th
 - **Use it when:** Use this family when you have a decent BC or VLA policy (roughly 20-60% success) on a specific task, a way to label episodes success or failure, and ideally a teleop device for takeovers, but you do not want to backprop RL through a large flow or diffusion sampler. Start with curation (RoboDrop, QoQ or CUPID-style audits, or cheap smoothness filters) when your demos are mixed-quality.
 - **What changed in 2025–26:** The big shift came with pi*0.6/RECAP in November 2025. Advantage-conditioned BC, where the policy is conditioned on a binarized advantage token and classifier-free guidance is optional, suits flow VLAs whose likelihood is awkward to weight, and it joined advantage-weighted BC as a main option; RECAP names CFGRL (May 2025) as the closest prior formulation. In the next ten months at least a dozen groups adopted or adapted the recipe: GigaBrain RAMP, chi0, DexPIE, DEED, ROVE, STEAM, Robo-ValueRL, PACE, DistAL, Facet-0, CLIFT and a prizewinning LeHome Challenge entry (1st in the simulation round, 2nd in the real-world final).
 
-**82 entries**, newest first. ⭐ marks must-know work.
+**86 entries**, newest first. ⭐ marks must-know work.
 
+
+## November 2026
+
+- **[NegWAM](https://arxiv.org/abs/2611.08111)** (Zhang et al., 2026-11-05) — Safety post-training of a driving world action model with near-expert negative trajectories as repulsive anchors alongside flow matching; 40.4 EPDMS on NAVSIM v2 navhard, a 4.1% relative gain over the strongest scorer-free WAM baseline. · [code](https://github.com/Zizizi-hao/NegWAM)
+- **[GUILD](https://arxiv.org/abs/2611.05368)** (Dass et al., 2026-11-03) — Iterative guided data collection: VLM task proposals, then predictive data attribution estimates each collected trajectory's effect on deployment performance to steer the next round; more sample-efficient than passive collection and experienced roboticists in simulation and real.
+- **[TIF](https://arxiv.org/abs/2611.04873)** (Kong et al., 2026-11-03) — Audits world-model-predicted rewards with a learned overestimation auditor before replacing behavior-cloning supervision with imagined candidates; 76.25% mean LIBERO success, 3.00 points above training on the existing trajectories at the same trajectory count and budget.
+- **[REPAIR](https://arxiv.org/abs/2611.02777)** (Jiang et al., 2026-11-02) — Distills RL specialists into a flow-matching VLA: specialist action candidates weighted by its critic supervise the VLA, first on specialist-assisted rollouts, then on its own; 100% success on six real-robot tasks with lower jerk than specialist-assisted execution.
 
 ## October 2026
 

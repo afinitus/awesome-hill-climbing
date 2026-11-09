@@ -11,8 +11,14 @@ Build a stand-in for the real robot, either a learned video or latent world mode
 - **Use it when:** Use evaluation infrastructure first, almost always. If you will compare more than a handful of checkpoints, build a twin or learned evaluator and validate it on 5-10 checkpoints with paired real trials (report Pearson r and MMRV) before trusting it.
 - **What changed in 2025–26:** In the last 12 months the family went from 'world models as evaluators' to 'world models as RL environments for VLAs', and then to 'making those environments trustworthy'. From September to November 2025, World-Env, VLA-RFT and WMPO ran GRPO/PPO-style RL for VLAs inside learned world models, scored by a VLM judge, a learned success classifier or similarity to a reference rollout; the draw was on-policy RL without resets. By February-March 2026 the focus had shifted to hallucination and compounding error: WoVR (keyframe-initialized rollouts, model-policy co-evolution), VLAW and PlayWorld (grounding the model in real policy rollouts or failure-rich play data) and VLA-MBPO (short imagined branches) each target ways an imperfect world model misleads the policy. On real robots, RISE reports 30-35% -> 85-95% (20 trials per task) and WoVR 51.1 -> 80.0 on a Franka, and evaluators were validated at larger scale (Veo against 1600+ real trials; RoboWorld at r = 0.989 with the RoboArena leaderboard).
 
-**123 entries**, newest first. ⭐ marks must-know work.
+**126 entries**, newest first. ⭐ marks must-know work.
 
+
+## November 2026
+
+- **[MAC-v2](https://arxiv.org/abs/2611.07245)** (Park et al., 2026-11-04) — Pixel-based offline RL with long-horizon model-based value expansion through a reconstruction-free latent world model with action chunking; strong results against model-free and model-based offline baselines on visual OGBench, MMBench2, Robomimic and LIBERO-10.
+- **[PrimeSim](https://arxiv.org/abs/2611.04870)** (Davies et al., 2026-11-03) — Action-conditioned multiview world model simulator midtrained on 30,110 hours from 22 platforms and post-trained to roll out autoregressively; leads four of five WorldSimProbe suites against five open models, and its rollouts support GRPO policy optimization.
+- **[Right Ranking, Wrong Scale](https://arxiv.org/abs/2611.02699)** (Singh, 2026-11-02) — Reimplements the Robotic World Model dynamics and tests the RWM-U ensemble uncertainty used to penalize offline policy optimization: it ranks rollout errors well, but one-sigma coverage is 4.6% at 100 steps versus 68% for a calibrated Gaussian.
 
 ## October 2026
 

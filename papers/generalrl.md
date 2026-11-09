@@ -11,8 +11,15 @@ Not robot-manipulation papers: scaling laws for value functions and RL compute, 
 - **Use it when:** Read these when you are choosing an algorithm family or a compute budget, or when a robot paper cites an idea from language-model RL and you want the original.
 - **What changed in 2025–26:** RL for language models and RL for robot policies increasingly share a toolkit in 2025-26: critic-free group baselines, KL-anchored fine-tuning from a pretrained model, learned verifiers, and spending compute at test time. Real-robot work still leans heavily on off-policy critics (SAC or TD3 with RLPD-style demo mixing), which language-model RL rarely uses.
 
-**98 entries**, newest first. ⭐ marks must-know work.
+**102 entries**, newest first. ⭐ marks must-know work.
 
+
+## November 2026
+
+- **[The Evolution Strategies Paradox](https://arxiv.org/abs/2611.04113)** (Dailey et al., 2026-11-03) — Characterizes why ES fine-tuning of billion-parameter LLMs improves the parent while every offspring scores worse: high-dimensional perturbations degrade performance yet point in good directions, and aggregating them yields local improvement.
+- **[Revisiting SAC Critics](https://arxiv.org/abs/2611.05666)** (Kleuker et al., 2026-11-03) — Compares six soft actor-critic critic variants across full random hyperparameter searches on fourteen tasks: soft advantages and soft GAE add nothing, while a lambda-return critic trained on replayed segments without importance correction improves continuous control.
+- **[ANCHOR](https://arxiv.org/abs/2611.02177)** (Cho et al., 2026-11-01) — Offline-to-online RL without offline replay: an annealed KL anchor to the pretrained actor plus a small conservative critic regularizer reduces early catastrophic collapse on FrankaKitchen, AntMaze and Adroit while keeping asymptotic performance. · [code](https://github.com/Cho-Geonwoo/ANCHOR)
+- **[Value Forcing](https://arxiv.org/abs/2611.02160)** (Zheng et al., 2026-11-01) — Flow-matching return-distribution critic that enforces Bellman consistency at every noise level, as an actor-critic (VF) and an implicit value method (IVF); outperforms prior value-learning methods on 26 long-horizon offline RL tasks, most when data is limited.
 
 ## October 2026
 
