@@ -11,11 +11,12 @@ Not robot-manipulation papers: scaling laws for value functions and RL compute, 
 - **Use it when:** Read these when you are choosing an algorithm family or a compute budget, or when a robot paper cites an idea from language-model RL and you want the original.
 - **What changed in 2025–26:** RL for language models and RL for robot policies increasingly share a toolkit in 2025-26: critic-free group baselines, KL-anchored fine-tuning from a pretrained model, learned verifiers, and spending compute at test time. Real-robot work still leans heavily on off-policy critics (SAC or TD3 with RLPD-style demo mixing), which language-model RL rarely uses.
 
-**106 entries**, newest first. ⭐ marks must-know work.
+**107 entries**, newest first. ⭐ marks must-know work.
 
 
 ## November 2026
 
+- **[DM-PRM](https://arxiv.org/abs/2611.27068)** (Fan et al., 2026-11-20) — Zero-shot step credit: a yes/no decision model scores each step and its standardized answers are added to policy-gradient advantages; with Qwen2.5-1.5B it lifts GRPO by over twenty points on ALFWorld and over ten on WebShop.
 - **[LGPO](https://arxiv.org/abs/2611.15404)** (Zhang et al., 2026-11-11) — Replaces GRPO's importance ratio with likelihood-based gating that keeps a soft trust region without old-policy likelihoods; removing the ratio does not hurt stability while removing the trust region can collapse, and training time drops by about 18%.
 - **[Coverage collapse](https://arxiv.org/abs/2611.14467)** (Huang et al., 2026-11-10) — Shows REINFORCE, the basis of PPO and GRPO, can drive the probability of optimal responses to near zero even as reward improves, and that resetting the KL reference to the latest policy restores global convergence guarantees.
 - **[Branch-and-commit](https://arxiv.org/abs/2611.13003)** (Admoni et al., 2026-11-08) — Samples several continuations of a frozen RL policy from copied states and continues from the best; gains track return dispersion, raising return by 12.8% on Craftax-Medium, and dispersion-gated branching keeps 69% of the gain with 48% of the calls.
