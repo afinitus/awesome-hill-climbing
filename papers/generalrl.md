@@ -11,11 +11,25 @@ Not robot-manipulation papers: scaling laws for value functions and RL compute, 
 - **Use it when:** Read these when you are choosing an algorithm family or a compute budget, or when a robot paper cites an idea from language-model RL and you want the original.
 - **What changed in 2025–26:** RL for language models and RL for robot policies increasingly share a toolkit in 2025-26: critic-free group baselines, KL-anchored fine-tuning from a pretrained model, learned verifiers, and spending compute at test time. Real-robot work still leans heavily on off-policy critics (SAC or TD3 with RLPD-style demo mixing), which language-model RL rarely uses.
 
-**107 entries**, newest first. ⭐ marks must-know work.
+**118 entries**, newest first. ⭐ marks must-know work.
 
+
+## December 2026
+
+- **[VBCDP](https://arxiv.org/abs/2612.06512)** (Wang, 2026-12-03) — Online RL for generative policies as a change of measure from an offline reference process, learning value and drift from scalar critic values via a quadratic BSDE; mean gains of 13.5%-63.2% over matched frozen references on six DeepMind Control tasks.
+- **[ConVeRT](https://arxiv.org/abs/2612.04460)** (Cheng et al., 2026-12-02) — Fine-tunes the pretrained CaRL driving planner with PPO-Lagrangian under VLM-proposed, rule-verified weather constraints in CARLA; reward-only fine-tuning runs red lights in 38% of held-out Town05 episodes, and constrained groups run fewer.
+- **[GRACE](https://arxiv.org/abs/2612.02058)** (Li et al., 2026-12-01) — Splits training-inference mismatch into lag and engine discrepancy and centers updates, refreshes the sampler or truncates accordingly; matches on-policy training with 7-9 times fewer refreshes under a stale sampler, with Qwen3 models up to 8B.
+- **[SeqSC](https://arxiv.org/abs/2612.02448)** (Zhang, 2026-12-01) — Sequence-level score centering cancels rollout-trainer drift for sequence-level importance-ratio RL; across fifteen mismatch settings with Qwen3 4B-30B it improves mean accuracy over token-level centering by 14.6 points for Seq-TIS and 12.7 for GSPO.
+- **[CoMeT-VLA](https://arxiv.org/abs/2612.01352)** (Zhang et al., 2026-12-01) — GRPO on a driving VLA's language policy with trajectory-level rewards while the trajectory decoder stays frozen; on AlpaSim the pass rate rises from 50.1% to 59.2% over the Alpamayo base, with 4.56x faster inference.
 
 ## November 2026
 
+- **[RFPO](https://arxiv.org/abs/2611.38446)** (Xie et al., 2026-11-28) — A ratio-free reward-weighted likelihood surrogate with z-scored advantages, negative samples and a per-token trust region; as Qwen3-4B steps per batch grow to 32, GRPO collapses on LiveCodeBench-v6 (0.67 to 0.24) while RFPO stays at 0.67.
+- **[Argus](https://arxiv.org/abs/2611.37876)** (Yin et al., 2026-11-27) — Transfers a raster driving policy trained by 5M hours of self-play RL to cameras by aligning only its image encoder; aligned on 25 hours of views, it beats every compared camera policy in closed loop by 5.8 points on PAI.
+- **[Pisco Sour](https://arxiv.org/abs/2611.37909)** (Dauner et al., 2026-11-27) — Post-trains end-to-end driving models by on-policy distillation from a privileged RL teacher mixed with human demonstrations; in AlpaSim it raises FlashDrive's distance per infraction from 0.9 to 5.6 km and TransFuser's from 1.7 to 3.1 km.
+- **[To Critic Or Not](https://arxiv.org/abs/2611.32013)** (Wei et al., 2026-11-24) — Over 1,200 runs in control, math and terminal-agent tasks, compares PPO and GRPO gradient alignment: PPO leads at small batch sizes, GRPO overtakes heavily bootstrapped PPO at larger batches, and critics pay off at small compute budgets.
+- **[ARS-VLM](https://arxiv.org/abs/2611.32147)** (Wang et al., 2026-11-24) — Forward-only augmented random search for VLM post-training with a contrastive visual perturbation basis and soft subspace anchoring; on Qwen3-VL-8B it reaches 61.0% validation accuracy in 20 steps versus 150 for GRPO.
+- **[ES vs PG for LLM Fine-Tuning](https://arxiv.org/abs/2611.29795)** (Liang et al., 2026-11-22) — Explains evolution strategies versus policy gradients by effective dimension versus effective horizon; with Qwen2.5-7B, PG leads on short-horizon tasks and ties on math, while on Terminal-Bench ES beats a released PG checkpoint.
 - **[DM-PRM](https://arxiv.org/abs/2611.27068)** (Fan et al., 2026-11-20) — Zero-shot step credit: a yes/no decision model scores each step and its standardized answers are added to policy-gradient advantages; with Qwen2.5-1.5B it lifts GRPO by over twenty points on ALFWorld and over ten on WebShop.
 - **[LGPO](https://arxiv.org/abs/2611.15404)** (Zhang et al., 2026-11-11) — Replaces GRPO's importance ratio with likelihood-based gating that keeps a soft trust region without old-policy likelihoods; removing the ratio does not hurt stability while removing the trust region can collapse, and training time drops by about 18%.
 - **[Coverage collapse](https://arxiv.org/abs/2611.14467)** (Huang et al., 2026-11-10) — Shows REINFORCE, the basis of PPO and GRPO, can drive the probability of optimal responses to near zero even as reward improves, and that resetting the KL reference to the latest policy restores global convergence guarantees.
