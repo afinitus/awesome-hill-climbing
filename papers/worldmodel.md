@@ -11,8 +11,15 @@ Build a stand-in for the real robot, either a learned video or latent world mode
 - **Use it when:** Use evaluation infrastructure first, almost always. If you will compare more than a handful of checkpoints, build a twin or learned evaluator and validate it on 5-10 checkpoints with paired real trials (report Pearson r and MMRV) before trusting it.
 - **What changed in 2025–26:** In the last 12 months the family went from 'world models as evaluators' to 'world models as RL environments for VLAs', and then to 'making those environments trustworthy'. From September to November 2025, World-Env, VLA-RFT and WMPO ran GRPO/PPO-style RL for VLAs inside learned world models, scored by a VLM judge, a learned success classifier or similarity to a reference rollout; the draw was on-policy RL without resets. By February-March 2026 the focus had shifted to hallucination and compounding error: WoVR (keyframe-initialized rollouts, model-policy co-evolution), VLAW and PlayWorld (grounding the model in real policy rollouts or failure-rich play data) and VLA-MBPO (short imagined branches) each target ways an imperfect world model misleads the policy. On real robots, RISE reports 30-35% -> 85-95% (20 trials per task) and WoVR 51.1 -> 80.0 on a Franka, and evaluators were validated at larger scale (Veo against 1600+ real trials; RoboWorld at r = 0.989 with the RoboArena leaderboard).
 
-**138 entries**, newest first. ⭐ marks must-know work.
+**142 entries**, newest first. ⭐ marks must-know work.
 
+
+## December 2026
+
+- **[InteractVLA (driving)](https://arxiv.org/abs/2612.14504)** (Tang et al., 2026-12-09) — Driving VLA that turns its own action-conditioned predicted transitions into imagined multi-step experience for GRPO with interaction-aware feedback and return-to-go credit; 88.3 PDMS under 5-second continued planning on NAVSIM, 8.4 points above DynVLA.
+- **[RoboAct-WorldVLA](https://arxiv.org/abs/2612.12818)** (Zhang et al., 2026-12-08) — A latent action-understanding world model and language-aligned value evaluator score candidate actions from a generator or pretrained VLA, trained offline then refined online with environment rewards; average success gains of 3.6-9.0 points across evaluated VLA backbones.
+- **[LinearEWM](https://arxiv.org/abs/2612.10559)** (Yan et al., 2026-12-07) — Fast action-conditioned multi-view video world model used as a closed-loop simulator; policies trained on its generated videos rise from 71.5% to 98.0% on RoboTwin and from 88.1% to 96.8% on LIBERO over their SFT baselines.
+- **[TwinWM](https://arxiv.org/abs/2612.08422)** (Chen et al., 2026-12-04) — Video world model fine-tuned on a calibrated digital twin's counterfactual executions via contact-weighted Flow-DPO; raises five-policy ranking agreement with the twin from rho=0.616 to 0.895 over the SFT model.
 
 ## November 2026
 

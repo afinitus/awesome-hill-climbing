@@ -11,11 +11,13 @@ Not robot-manipulation papers: scaling laws for value functions and RL compute, 
 - **Use it when:** Read these when you are choosing an algorithm family or a compute budget, or when a robot paper cites an idea from language-model RL and you want the original.
 - **What changed in 2025–26:** RL for language models and RL for robot policies increasingly share a toolkit in 2025-26: critic-free group baselines, KL-anchored fine-tuning from a pretrained model, learned verifiers, and spending compute at test time. Real-robot work still leans heavily on off-policy critics (SAC or TD3 with RLPD-style demo mixing), which language-model RL rarely uses.
 
-**118 entries**, newest first. ⭐ marks must-know work.
+**120 entries**, newest first. ⭐ marks must-know work.
 
 
 ## December 2026
 
+- **[FlowRDM](https://arxiv.org/abs/2612.16508)** (Feng et al., 2026-12-10) — Post-trains flow models by matching samples to their reward-weighted distribution in feature space, comparing actions sampled at the same visited state in control; improves a closed-loop driving policy's distance per at-fault event by 45.5% over the base.
+- **[PAC](https://arxiv.org/abs/2612.10857)** (Shan et al., 2026-12-07) — PPO critic trained with a pretraining-aligned binary cross-entropy objective and proximal online regularization that reduces to value-space smoothing, scaling from 0.6B to 32B; up to 3.7x higher sample efficiency than GRPO on multi-turn search.
 - **[VBCDP](https://arxiv.org/abs/2612.06512)** (Wang, 2026-12-03) — Online RL for generative policies as a change of measure from an offline reference process, learning value and drift from scalar critic values via a quadratic BSDE; mean gains of 13.5%-63.2% over matched frozen references on six DeepMind Control tasks.
 - **[ConVeRT](https://arxiv.org/abs/2612.04460)** (Cheng et al., 2026-12-02) — Fine-tunes the pretrained CaRL driving planner with PPO-Lagrangian under VLM-proposed, rule-verified weather constraints in CARLA; reward-only fine-tuning runs red lights in 38% of held-out Town05 episodes, and constrained groups run fewer.
 - **[GRACE](https://arxiv.org/abs/2612.02058)** (Li et al., 2026-12-01) — Splits training-inference mismatch into lag and engine discrepancy and centers updates, refreshes the sampler or truncates accordingly; matches on-policy training with 7-9 times fewer refreshes under a stale sampler, with Qwen3 models up to 8B.

@@ -11,8 +11,15 @@ These methods leave the policy alone and build the score it climbs against: a le
 - **Use it when:** Use this family when success is sparse or expensive to judge and the task is long or multi-stage. Examples: cloth folding, insertion sequences, anything where a rollout that gets 80% of the way looks the same as one that fails at once under a success bit.
 - **What changed in 2025–26:** Per-task rankers (Rank2Reward) and pretrained visual-embedding rewards (VIP, trained on Ego4D human video) gave way to VLM reward models trained on large pooled datasets: Robo-Dopamine on over 3,400 hours, Robometer on RBM-1M (over 1M trajectories), RynnValue on over 7,000 hours. Training data now deliberately includes real or synthesized failures, so models can score failed rollouts and not only expert ones (RoboReward's counterfactual relabeling of successful episodes, Robometer's trajectory-comparison loss over failed trajectories). Shaping got more careful: Robo-Dopamine feeds progress in through policy-invariant shaping instead of as raw reward. In RECAP-style loops the value model itself became a lever: with the same RECAP pipeline, ViVa reports 80.0% average real success with its value vs 63.3% with a VLM value. The 'No Free Checker' survey notes that how far a policy can be optimized against a learned robot verifier is still largely unstudied, and that no shared benchmark for verifier exploitability exists yet.
 
-**120 entries**, newest first. ⭐ marks must-know work.
+**124 entries**, newest first. ⭐ marks must-know work.
 
+
+## December 2026
+
+- **[Sound2Place](https://arxiv.org/abs/2612.18391)** (Wang et al., 2026-12-11) — Contact-audio reward from impact loudness, contact events and tail energy, generated in simulation and recorded on the real robot for residual adaptation of placement policies; 91.11-93.33% real-world success across four object categories under the audio criterion.
+- **[TouchMeter](https://arxiv.org/abs/2612.17163)** (Wu et al., 2026-12-10) — Event-aware reward model grounding instruction-conditioned progress in tactile and gripper interaction events, predicting progress, keyframes and next-event countdowns; with RGB-only inference it attains 0.95 OOD VOC-last and 0.74 OOD Kendall's tau_a on RBM-EVAL.
+- **[APE](https://arxiv.org/abs/2612.13848)** (Lee et al., 2026-12-08) — VLM agents tracking gripper motion, object states and contact estimate progress and diagnose failure timing, type and re-entry point; weighting a policy's own rollout segments by progress gain boosts success by 37% in simulation and 60% on a real robot.
+- **[RoboProgress](https://arxiv.org/abs/2612.10013)** (Pacaud et al., 2026-12-06) — Vision-language reward model that localizes relevant objects and zooms in before frame-level progress estimation, trained on 80k trajectories including generated failures; best on OOD progress and failure-detection benchmarks and improves online RL and data filtering.
 
 ## November 2026
 
