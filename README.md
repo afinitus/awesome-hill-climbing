@@ -7,7 +7,7 @@
 
 > Papers, posts, code and courses on **hill-climbing robot policies**: improving task reliability after pretraining or imitation learning. RL fine-tuning, residual and steering policies, advantage-weighted retraining, human corrections, test-time verifiers, reward and world models, sim-to-real, and the classic black-box search underneath it all.
 
-**1518 papers and posts** · **1282 since September 2025** · **122 must-know (⭐)** · **242 tools, courses and benchmarks** · updated **2026-12-14**
+**1580 papers and posts** · **1344 since September 2025** · **122 must-know (⭐)** · **244 tools, courses and benchmarks** · updated **2026-12-21**
 
 **Interactive explainer: [Climbing the Nines](https://afinitus.github.io/awesome-hill-climbing/)**: the hill-climbing loop, the RL ideas underneath, a timeline from September 2025 onward, the course results, and a searchable index of every paper.
 
@@ -47,8 +47,67 @@ A pretrained robot policy that works half the time needs more reliable behavior 
 
 ## What's new
 
-**147 papers and posts from the last 14 days** (2026-11-30 to 2026-12-14), newest first. Descriptions are on each family page.
+**129 papers and posts from the last 14 days** (2026-12-07 to 2026-12-21), newest first. Descriptions are on each family page.
 
+- `2026-12-18` **[The Evaluator Within](https://arxiv.org/abs/2612.30320)**: Uncovering Emergent Self-Evaluation in Embodied Models (Deng et al.) · [Test-time search & verifiers](papers/testtime.md)
+- `2026-12-18` **[CALM](https://arxiv.org/abs/2612.30370)**: Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation (Chen et al.) · [Advantage-weighted & filtered BC](papers/advbc.md)
+- `2026-12-18` **[CrossTTT](https://arxiv.org/abs/2612.30624)**: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training (Gan et al.) · [Test-time search & verifiers](papers/testtime.md)
+- `2026-12-18` **[RelVerify](https://arxiv.org/abs/2612.30140)**: Detecting VLA Execution Failures via Task-Critical Relational State Specifications (Li et al.) · [Test-time search & verifiers](papers/testtime.md)
+- `2026-12-18` **[ManiCycle](https://arxiv.org/abs/2612.30834)**: Closing the Loop on Policy Self-Improvement with Weight Editing (Jiang et al.) · [Black-box search](papers/blackbox.md)
+- `2026-12-18` **[TacFRS](https://arxiv.org/abs/2612.30045)**: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models (Liu et al.) · [Residual, edit & steering policies](papers/residual.md)
+- `2026-12-18` **[FQC](https://arxiv.org/abs/2612.30343)**: Factored Q-Chunking (Zhu et al.) · [Off-policy critics & offline-to-online RL](papers/offpolicy.md)
+- `2026-12-18` **[AuroRUA](https://arxiv.org/abs/2612.31345)**: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning (Li et al.) · [Advantage-weighted & filtered BC](papers/advbc.md)
+- `2026-12-18` **[DAPC](https://arxiv.org/abs/2612.30083)**: One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning (Qin et al.) · [On-policy policy gradients](papers/onpolicy.md)
+- `2026-12-18` **[Near-miss test for VLM reward models](https://arxiv.org/abs/2612.30279)**: Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation (Yang et al.) · [Reward, value & progress models](papers/reward.md)
+- `2026-12-18` **[DS-GRPO](https://arxiv.org/abs/2612.30695)**: Noise-Space Adaptation of Diffusion Policies with Action-Space Verification (Huang et al.) · [Residual, edit & steering policies](papers/residual.md)
+- `2026-12-17` **[REINFORCE-K](https://arxiv.org/abs/2612.27713)**: Stable Asynchronous RL with KL-Regularized Importance Sampling (Hu et al.) · [Broader RL advances that transfer](papers/generalrl.md)
+- `2026-12-17` **[AOE](https://arxiv.org/abs/2612.28265)**: Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation (Nie et al.) · [Sim-to-real & real-to-sim](papers/simreal.md)
+- `2026-12-17` **[URA](https://arxiv.org/abs/2612.29055)**: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes (Jia et al.) · [World models & evaluation](papers/worldmodel.md)
+- `2026-12-17` **[DexLoop](https://arxiv.org/abs/2612.29272)**: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training (Yang et al.) · [Human corrections & DAgger](papers/hitl.md)
+- `2026-12-17` **[Lessons, Not Gradients](https://arxiv.org/abs/2612.27860)**: Experience-Driven Learning for Robotic Agents (Lau et al.) · [Black-box search](papers/blackbox.md)
+- `2026-12-17` **[PEAR-Go](https://arxiv.org/abs/2612.29072)**: Learning to Use Robots Efficiently (Chen et al.) · [On-policy policy gradients](papers/onpolicy.md)
+- `2026-12-17` **[Corrected Self-Distillation (CSD)](https://arxiv.org/abs/2612.29249)**: Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving (Chen et al.) · [Broader RL advances that transfer](papers/generalrl.md)
+- `2026-12-17` **[SFEdit](https://arxiv.org/abs/2612.29330)**: Flow Policy Optimization with Steerable Editing (Guo et al.) · [Off-policy critics & offline-to-online RL](papers/offpolicy.md)
+- `2026-12-17` **[SRS](https://arxiv.org/abs/2612.28005)**: Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL (Shin et al.) · [Residual, edit & steering policies](papers/residual.md)
+- `2026-12-17` **[DiPA-WM](https://arxiv.org/abs/2612.29789)**: Diffusion Policy Adaptation with Continual World Modeling (Adham et al.) · [World models & evaluation](papers/worldmodel.md)
+- `2026-12-16` **[FourSight](https://arxiv.org/abs/2612.25992)**: Foreseeing and Fixing the Four Sources of Lost Success in Imitation Policies (Shi et al.) · [Advantage-weighted & filtered BC](papers/advbc.md)
+- `2026-12-16` **[TwinTrial](https://arxiv.org/abs/2612.26425)**: Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators (Zhao et al.) · [World models & evaluation](papers/worldmodel.md)
+- `2026-12-16` **[Self-evolving harness for RoboMME](https://arxiv.org/abs/2612.26742)**: Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation (Chen et al.) · [Test-time search & verifiers](papers/testtime.md)
+- `2026-12-16` **[ContrastFlow](https://arxiv.org/abs/2612.27445)**: Improving Generalist Policies via Contrastive Flow at Test-Time (Dalal et al.) · [Residual, edit & steering policies](papers/residual.md)
+- `2026-12-16` **[WMsysID](https://arxiv.org/abs/2612.25700)**: World-Model-Based System Identification and Adaptive Humanoid Control (Chen et al.) · [Sim-to-real & real-to-sim](papers/simreal.md)
+- `2026-12-16` **[Cardea](https://arxiv.org/abs/2612.27229)**: Learning How Much Robot Policies Should Rely on Imagination (Yang et al.) · [Residual, edit & steering policies](papers/residual.md)
+- `2026-12-16` **[COHERE](https://arxiv.org/abs/2612.27471)**: Scaling Unattended Evolution of Robot-Use Agents in the Real World (Mao et al.) · [Black-box search](papers/blackbox.md)
+- `2026-12-16` **[TTT-E2E](https://arxiv.org/abs/2612.27496)**: End-to-End Test-Time Training for Object Navigation (Li et al.) · [Human corrections & DAgger](papers/hitl.md)
+- `2026-12-16` **[Narcissus](https://arxiv.org/abs/2612.26114)**: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution (Cao et al.) · [Sim-to-real & real-to-sim](papers/simreal.md)
+- `2026-12-16` **[ReOPD](https://arxiv.org/abs/2612.26675)**: Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation (Yan et al.) · [On-policy policy gradients](papers/onpolicy.md)
+- `2026-12-16` **[GigaBrain-R0](https://arxiv.org/abs/2612.26856)**: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation (Team et al.) · [Off-policy critics & offline-to-online RL](papers/offpolicy.md)
+- `2026-12-16` **[TrustIntervene](https://arxiv.org/abs/2612.26920)**: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning (Liu et al.) · [Human corrections & DAgger](papers/hitl.md)
+- `2026-12-16` **[FMSA](https://arxiv.org/abs/2612.26338)**: Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO (Chen et al.) · [Test-time search & verifiers](papers/testtime.md)
+- `2026-12-16` **[Explicit Intelligence](https://arxiv.org/abs/2612.26639)**: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments (Guo et al.) · [Sim-to-real & real-to-sim](papers/simreal.md)
+- `2026-12-15` **[Fidelity-Resolution Principle](https://arxiv.org/abs/2612.24328)**: The Fidelity-Resolution Principle: When Fine-Grained Credit Helps or Hurts Reinforcement Learning (Ettorre et al.) · [Broader RL advances that transfer](papers/generalrl.md)
+- `2026-12-15` **[SCALPEL](https://arxiv.org/abs/2612.23648)**: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies (Ren et al.) · [Black-box search](papers/blackbox.md)
+- `2026-12-15` **[SurgVerse](https://arxiv.org/abs/2612.25474)**: Improving Counterfactual Action Faithfulness for Surgical World Models (Wu et al.) · [World models & evaluation](papers/worldmodel.md)
+- `2026-12-15` **[ARISE](https://arxiv.org/abs/2612.24235)**: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree (Huang et al.) · [Test-time search & verifiers](papers/testtime.md)
+- `2026-12-15` **[Under Pressure](https://arxiv.org/abs/2612.24602)**: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning (Shen et al.) · [Reward, value & progress models](papers/reward.md)
+- `2026-12-15` **[Glancer](https://arxiv.org/abs/2612.24607)**: Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents (Li et al.) · [Test-time search & verifiers](papers/testtime.md)
+- `2026-12-15` **[ReSET](https://arxiv.org/abs/2612.24820)**: Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention (Wu et al.) · [Test-time search & verifiers](papers/testtime.md)
+- `2026-12-15` **[RoboPRM](https://arxiv.org/abs/2612.23627)**: Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering (Wang et al.) · [Reward, value & progress models](papers/reward.md)
+- `2026-12-14` **[NRD](https://arxiv.org/abs/2612.21354)**: Contact-Aware Neural Reduced Dynamics for Robot Policy Learning (Zhang et al.) · [World models & evaluation](papers/worldmodel.md)
+- `2026-12-14` **[Drift and Distance](https://arxiv.org/abs/2612.21267)**: When Is Score Centering Enough in Asynchronous RL? (Liu et al.) · [Broader RL advances that transfer](papers/generalrl.md)
+- `2026-12-14` **[Optimizer agent vs learning-rate sweep](https://arxiv.org/abs/2612.22083)**: Can an Optimizer Agent Replace a Learning-Rate Sweep? A Diagnostic Study of Agent-in-the-Loop Optimization for VLA Post-Training (Li et al.) · [Black-box search](papers/blackbox.md)
+- `2026-12-14` **[WorldEdit](https://arxiv.org/abs/2612.21440)**: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them (Luo et al.) · [World models & evaluation](papers/worldmodel.md)
+- `2026-12-14` **[Kinematic Re-Anchoring](https://arxiv.org/abs/2612.22954)**: Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs (Hu et al.) · [Test-time search & verifiers](papers/testtime.md)
+- `2026-12-14` **[SPC](https://arxiv.org/abs/2612.23433)**: Semi-Privileged Critics for Real-World RL (Singh et al.) · [Off-policy critics & offline-to-online RL](papers/offpolicy.md)
+- `2026-12-14` **[PCAT](https://arxiv.org/abs/2612.21809)**: Policy-Conditioned Agentic Teaching: LLMs as Teachers that Improve VLA Performance at the Competence Frontier (Sun et al.) · [Human corrections & DAgger](papers/hitl.md)
+- `2026-12-14` **[MRAS-WM](https://arxiv.org/abs/2612.22378)**: Test-Time Adaptation of Frozen World Models for Predictive Action Selection (Shimada et al.) · [World models & evaluation](papers/worldmodel.md)
+- `2026-12-14` **[ACTA](https://arxiv.org/abs/2612.22550)**: Agentic Controller Design from Quantitative and Natural-Language Feedback (Risi et al.) · [Black-box search](papers/blackbox.md)
+- `2026-12-14` **[Bayesian-RUA](https://arxiv.org/abs/2612.22791)**: Posterior-Guided Epistemic Control Across Robot-Use Agents (Wu et al.) · [Test-time search & verifiers](papers/testtime.md)
+- `2026-12-12` **[DemoEvo](https://arxiv.org/abs/2612.19550)**: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills (Chen et al.) · [Black-box search](papers/blackbox.md)
+- `2026-12-12` **[Risk-controlled internal stopping](https://arxiv.org/abs/2612.19947)**: Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies (Yang et al.) · [Test-time search & verifiers](papers/testtime.md)
+- `2026-12-12` **[Self-Shot](https://arxiv.org/abs/2612.20074)** In-Context Learning for Robot-Use Agents (Zhao et al.) · [Black-box search](papers/blackbox.md)
+- `2026-12-12` **[Reshaping Action Flow](https://arxiv.org/abs/2612.19798)**: Behavior Correction for Flow-Matching Vision-Language-Action Policies (Lin et al.) · [Human corrections & DAgger](papers/hitl.md)
+- `2026-12-12` **[KeyTree](https://arxiv.org/abs/2612.19717)**: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees (Jia et al.) · [World models & evaluation](papers/worldmodel.md)
+- `2026-12-12` **[Sys0.5](https://arxiv.org/abs/2612.19876)**: Decoupling Action Generation from Physical Execution for Dexterous Manipulation (Yang et al.) · [Residual, edit & steering policies](papers/residual.md)
 - `2026-12-11` **[Sim-to-Real WSP](https://arxiv.org/abs/2612.17806)**: Sim-to-Real Policy Repair using Weight-Space Programming (Raza et al.) · [Sim-to-real & real-to-sim](papers/simreal.md)
 - `2026-12-11` **[ReCaP](https://arxiv.org/abs/2612.17848)**: Resumable Code as Policy with On-Demand LLM Recovery (Kadaveru et al.) · [Test-time search & verifiers](papers/testtime.md)
 - `2026-12-11` **[RVS](https://arxiv.org/abs/2612.18383)**: Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations (Guo et al.) · [Residual, edit & steering policies](papers/residual.md)
@@ -56,6 +115,8 @@ A pretrained robot policy that works half the time needs more reliable behavior 
 - `2026-12-11` **[RePract](https://arxiv.org/abs/2612.18043)**: Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice (Chen et al.) · [Sim-to-real & real-to-sim](papers/simreal.md)
 - `2026-12-11` **[Thinker-RSI](https://arxiv.org/abs/2612.18668)**: A Self-Improving Agentic Harness for Humanoid Robot (Team et al.) · [Black-box search](papers/blackbox.md)
 - `2026-12-11` **[TD-SRFT](https://arxiv.org/abs/2612.17955)**: Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving (Liu et al.) · [Human corrections & DAgger](papers/hitl.md)
+- `2026-12-11` **[EARN](https://arxiv.org/abs/2612.19296)**: Online RL Must Earn Control of the Robot (Manor et al.) · [Residual, edit & steering policies](papers/residual.md)
+- `2026-12-11` **[Robotic Reward-R1](https://arxiv.org/abs/2612.19314)**: RL-Based Reward Model Training for World-Model-Driven VLA Policy (Liu et al.) · [Reward, value & progress models](papers/reward.md)
 - `2026-12-11` **[Sound2Place](https://arxiv.org/abs/2612.18391)**: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards (Wang et al.) · [Reward, value & progress models](papers/reward.md)
 - `2026-12-10` **[ASRC](https://arxiv.org/abs/2612.16584)**: Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware (Shi et al.) · [Sim-to-real & real-to-sim](papers/simreal.md)
 - `2026-12-10` **[L2M-RC](https://arxiv.org/abs/2612.17077)**: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning (Momit et al.) · [Residual, edit & steering policies](papers/residual.md)
@@ -63,6 +124,7 @@ A pretrained robot policy that works half the time needs more reliable behavior 
 - `2026-12-10` **[DoS-VLA](https://arxiv.org/abs/2612.17024)**: Distilling Optimized Safety Policies into Vision-Language-Action Models (Hou et al.) · [Advantage-weighted & filtered BC](papers/advbc.md)
 - `2026-12-10` **[TouchMeter](https://arxiv.org/abs/2612.17163)**: Grounding Robotic Reward Models in Physical Interaction Events (Wu et al.) · [Reward, value & progress models](papers/reward.md)
 - `2026-12-10` **[PACE-GRPO](https://arxiv.org/abs/2612.17766)**: Rethinking Exploration in Online RL with Diffusion-Based Robot Policies (Khan et al.) · [On-policy policy gradients](papers/onpolicy.md)
+- `2026-12-10` **[Entropy ledger (WISE)](https://arxiv.org/abs/2612.19194)**: Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards (Li) · [Broader RL advances that transfer](papers/generalrl.md)
 - `2026-12-10` **[COMPASS](https://arxiv.org/abs/2612.17166)**: What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy (Liu et al.) · [Test-time search & verifiers](papers/testtime.md)
 - `2026-12-10` **[VSAS/AVS](https://arxiv.org/abs/2612.16143)**: Visual State-Attention Stagnation for Detecting and Escaping VLA Failures (Choi et al.) · [Test-time search & verifiers](papers/testtime.md)
 - `2026-12-10` **[DriveSurgeon](https://arxiv.org/abs/2612.16385)**: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing (Li et al.) · [Black-box search](papers/blackbox.md)
@@ -116,86 +178,6 @@ A pretrained robot policy that works half the time needs more reliable behavior 
 - `2026-12-07` **[The Illusion of Success](https://arxiv.org/abs/2612.10781)**: Why Valid Demonstrations Break Visuomotor Policies (Cui et al.) · [Advantage-weighted & filtered BC](papers/advbc.md)
 - `2026-12-07` **[ActionTTT](https://arxiv.org/abs/2612.11112)**: Geometry-Grounded Test-Time Training for Driving Action Models (Qu et al.) · [Test-time search & verifiers](papers/testtime.md)
 - `2026-12-07` **[Wander](https://arxiv.org/abs/2612.11204)**: Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy (Zhang et al.) · [Human corrections & DAgger](papers/hitl.md)
-- `2026-12-06` **[ESC](https://arxiv.org/abs/2612.09598)**: Credit Where Credit Is Due: Milestone-Guided Reinforcement Learning for Vision-Language-Action Models (Xu et al.) · [On-policy policy gradients](papers/onpolicy.md)
-- `2026-12-06` **[EXPO2](https://arxiv.org/abs/2612.09497)**: Performant Expressive Policy RL That Works Out of the Box (Dong et al.) · [Off-policy critics & offline-to-online RL](papers/offpolicy.md)
-- `2026-12-06` **[Self-Regulated Online Adaptation](https://arxiv.org/abs/2612.09568)** for End-to-End Driving (Fang et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-12-06` **[Between Policy and Controller](https://arxiv.org/abs/2612.09961)**: Post-Training Position Correction for a Frozen VLA (Wang) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-12-06` **[RoboProgress](https://arxiv.org/abs/2612.10013)**: Dense Reward Prediction with Spatio-Temporal Reasoning (Pacaud et al.) · [Reward, value & progress models](papers/reward.md)
-- `2026-12-05` **[PowerVLA](https://arxiv.org/abs/2612.09076)**: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations (Wang et al.) · [Off-policy critics & offline-to-online RL](papers/offpolicy.md)
-- `2026-12-05` **[System 0.5](https://arxiv.org/abs/2612.08624)**: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes (Yun et al.) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-12-05` **[THING](https://arxiv.org/abs/2612.09138)**: Driving Frozen Vision-Based Robot Policies by Active Touch (Syed et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-12-05` **[SteeringRSI](https://arxiv.org/abs/2612.08756)**: Self-Improving Steering for Persistent Deployment of Generalist Robot Policies (Li et al.) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-12-05` **[RoboMOPD](https://arxiv.org/abs/2612.09185)**: Interaction-Efficient Multi-Teacher On-Policy Distillation for Flow-Based Vision-Language-Action Models (Zhou et al.) · [Human corrections & DAgger](papers/hitl.md)
-- `2026-12-04` **[TRACE](https://arxiv.org/abs/2612.06941)**: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection (Shen et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-12-04` **[Sight-RLT](https://arxiv.org/abs/2612.07033)**: Control-Oriented RL Tokens from Vision-Language-Action Models (Huang et al.) · [Off-policy critics & offline-to-online RL](papers/offpolicy.md)
-- `2026-12-04` **[CoRGI](https://arxiv.org/abs/2612.06850)**: Collision-Aware VLA Replanning via Adaptive Guidance and Tail-to-Latent Initialization (Lee et al.) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-12-04` **[WMPSF](https://arxiv.org/abs/2612.06735)**: World Model Predictive Safety Filtering (Bland et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-12-04` **[SHARP](https://arxiv.org/abs/2612.06973)**: Surgical Hybrid Asymmetric Residual Policy with Visuomotor Reinforcement Learning (Wu et al.) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-12-04` **[AOPSI](https://arxiv.org/abs/2612.07980)**: Assisted On-Policy Self-Improvement for World Action Models (Park et al.) · [Advantage-weighted & filtered BC](papers/advbc.md)
-- `2026-12-04` **[From a Few Demos to the Whole Table](https://arxiv.org/abs/2612.08215)**: Active Noise Maps for Spatial Generalization of VLA Policies (Song et al.) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-12-04` **[TwinWM](https://arxiv.org/abs/2612.08422)**: A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models (Chen et al.) · [World models & evaluation](papers/worldmodel.md)
-- `2026-12-03` **[SimWorld as Policy](https://arxiv.org/abs/2612.04911)**: Reconstructed Worlds for Execution-Time Action Evaluation (Long et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-12-03` **[Agentic Data Curation](https://arxiv.org/abs/2612.06252)**: Coding Agents Can Train Policies to Privileged-Code Success Rates (Zhu et al.) · [Advantage-weighted & filtered BC](papers/advbc.md)
-- `2026-12-03` **[WAIT Features](https://arxiv.org/abs/2612.06308)**: Introspective Features for Failure Prediction in Vision-Language-Action Models (Shangguan et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-12-03` **[PAT](https://arxiv.org/abs/2612.04896)**: A Local Physical Agent That Teaches Its Own VLA (Lin et al.) · [Advantage-weighted & filtered BC](papers/advbc.md)
-- `2026-12-03` **[CLoSe-WAM](https://arxiv.org/abs/2612.05381)**: Closed-Loop Self-Correction for World-Action Driving Models (Yu et al.) · [Human corrections & DAgger](papers/hitl.md)
-- `2026-12-03` **[TACMI](https://arxiv.org/abs/2612.05625)**: Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval (Tsukakoshi et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-12-03` **[DexTacHIL-RL](https://arxiv.org/abs/2612.05756)**: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning (Wang et al.) · [Human corrections & DAgger](papers/hitl.md)
-- `2026-12-03` **[REMA](https://arxiv.org/abs/2612.05844)**: Efficient Online Robotic Reinforcement Learning with Explicit Manifold Alignment (Guo et al.) · [Off-policy critics & offline-to-online RL](papers/offpolicy.md)
-- `2026-12-03` **[Splicing](https://arxiv.org/abs/2612.06076)**: Exploration through Splicing (Hazan et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-12-03` **[SIP](https://arxiv.org/abs/2612.06153)**: Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models (Jia et al.) · [Advantage-weighted & filtered BC](papers/advbc.md)
-- `2026-12-03` **[VBCDP](https://arxiv.org/abs/2612.06512)**: Reinforcement Learning by Change of Measure: A BSDE Perspective for Generative Policies (Wang) · [Broader RL advances that transfer](papers/generalrl.md)
-- `2026-12-03` **[Fast-RUA](https://arxiv.org/abs/2612.06021)**: Post-Training a Real-Time Robot-Use Agent (Guo et al.) · [On-policy policy gradients](papers/onpolicy.md)
-- `2026-12-03` **[LoopEngine](https://arxiv.org/abs/2612.06147)**: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts (Jia et al.) · [Advantage-weighted & filtered BC](papers/advbc.md)
-- `2026-12-03` **[Residual RL Booster Catch](https://arxiv.org/abs/2612.06528)**: Learning to Catch a Rocket Booster with Residual Reinforcement Learning (Kumar et al.) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-12-03` **[DC-HIL + VRA](https://arxiv.org/abs/2612.05206)**: Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL (Kamiguchi et al.) · [Human corrections & DAgger](papers/hitl.md)
-- `2026-12-03` **[Pass-Critic](https://arxiv.org/abs/2612.05317)**: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies (Hu et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-12-03` **[Agentic Hill Climbing](https://arxiv.org/abs/2612.05579)**: Test-Time Policy Optimization for Robot Learning (Yuan et al.) · [Black-box search](papers/blackbox.md)
-- `2026-12-02` **[Scaling Gain Estimator](https://arxiv.org/abs/2612.02941)**: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models (Jin et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-12-02` **[Jacobian Descent Recovery](https://arxiv.org/abs/2612.03427)**: Safe Recovery from Uncertainty for Learned Robot Policies using Jacobian Descent (Empleo et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-12-02` **[World-as-Prompt](https://arxiv.org/abs/2612.03472)**: Rewriting Robot Observations for Robust Policy Execution (Fang et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-12-02` **[ActiveMoMa](https://arxiv.org/abs/2612.03729)**: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation (Qian et al.) · [Advantage-weighted & filtered BC](papers/advbc.md)
-- `2026-12-02` **[RTN](https://arxiv.org/abs/2612.03730)**: Reward-Tilted Noise for Generative Robot Policies (Pechler et al.) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-12-02` **[CASC](https://arxiv.org/abs/2612.04466)**: Cross-Attention Safety Critic for Failure Prediction and Mitigation (Sharpless et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-12-02` **[SplatSlopes](https://arxiv.org/abs/2612.03074)**: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain (Chavan et al.) · [Sim-to-real & real-to-sim](papers/simreal.md)
-- `2026-12-02` **[SomaForce-Cross](https://arxiv.org/abs/2612.03218)**: Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation (Liu et al.) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-12-02` **[NSC](https://arxiv.org/abs/2612.03665)**: Noise-Space Safety Corrector for Vision-Language-Action Models (Kim et al.) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-12-02` **[WACA](https://arxiv.org/abs/2612.03011)**: To Imagine Is to Decide: Post-Training World-Action Models with Hierarchical Credit Assignment (Wang et al.) · [On-policy policy gradients](papers/onpolicy.md)
-- `2026-12-02` **[Which Steps Matter](https://arxiv.org/abs/2612.03212)**: Not Where You Think: Which Steps Matter to Robot Policies (Yang et al.) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-12-02` **[LangSteer](https://arxiv.org/abs/2612.04646)**: Inference-Time Steering of Generative Policies with Language-Derived Value Maps (Lewkowicz et al.) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-12-02` **[ConVeRT](https://arxiv.org/abs/2612.04460)**: Verifying Offline VLM Constraints for Weather-Aware Driving Policy Fine-Tuning (Cheng et al.) · [Broader RL advances that transfer](papers/generalrl.md)
-- `2026-12-01` **[CritiqueWheel](https://arxiv.org/abs/2612.02720)**: Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving (Ganai et al.) · [Advantage-weighted & filtered BC](papers/advbc.md)
-- `2026-12-01` **[GRACE](https://arxiv.org/abs/2612.02058)**: Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning (Li et al.) · [Broader RL advances that transfer](papers/generalrl.md)
-- `2026-12-01` **[SeqSC](https://arxiv.org/abs/2612.02448)**: Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning (Zhang) · [Broader RL advances that transfer](papers/generalrl.md)
-- `2026-12-01` **[Runtime Failure Alarms](https://arxiv.org/abs/2612.02664)**: Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies (Zhu et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-12-01` **[Replay and Reinforce](https://arxiv.org/abs/2612.02847)**: Reusing One Demonstration to Learn Cross-Object Contact-Rich Manipulation (Shen et al.) · [Off-policy critics & offline-to-online RL](papers/offpolicy.md)
-- `2026-12-01` **[Mixture of Policies](https://arxiv.org/abs/2612.00939)**: Routing Generalist, Specialist, and Self-Improving Policies for BEHAVIOR-1K 2026 (Han et al.) · [Black-box search](papers/blackbox.md)
-- `2026-12-01` **[CAST](https://arxiv.org/abs/2612.01738)**: Validity Matters: Few-Shot Adaptive Curation of Simulation Trajectories for Sim-to-Real Robot Imitation Learning (Wang et al.) · [Advantage-weighted & filtered BC](papers/advbc.md)
-- `2026-12-01` **[ReViSE](https://arxiv.org/abs/2612.01887)**: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement (Lu et al.) · [Advantage-weighted & filtered BC](papers/advbc.md)
-- `2026-12-01` **[RegiSteer](https://arxiv.org/abs/2612.01958)**: Steering Policies with Emergent Registers (Bilecen et al.) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-12-01` **[CHORD](https://arxiv.org/abs/2612.02746)**: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning (Liu et al.) · [On-policy policy gradients](papers/onpolicy.md)
-- `2026-12-01` **[CoMeT-VLA](https://arxiv.org/abs/2612.01352)**: Towards Compact Driving Decisions through Trajectory Feedback (Zhang et al.) · [Broader RL advances that transfer](papers/generalrl.md)
-- `2026-12-01` **[Neso](https://arxiv.org/abs/2612.02557)**: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning (Li et al.) · [On-policy policy gradients](papers/onpolicy.md)
-- `2026-12-01` **[InSync](https://arxiv.org/abs/2612.04415)**: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning (Yu et al.) · [On-policy policy gradients](papers/onpolicy.md)
-- `2026-12-01` **[RRL-AC](https://arxiv.org/abs/2612.01035)**: Regularized Online Residual RL for High-Dimensional Action Chunks (Yoon et al.) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-12-01` **[GigaEvo-Robotics](https://arxiv.org/abs/2612.02290)**: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots (Cherepanov et al.) · [Black-box search](papers/blackbox.md)
-- `2026-12-01` **[WASD](https://arxiv.org/abs/2612.02446)**: Writing Agents Steer Dreams (Lin et al.) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-11-30` **[Evaluator Agreement and Regret](https://arxiv.org/abs/2611.41627)**: Ninety-Six Percent Correct: What an Evaluator's Agreement with Reality Guarantees About Decision Regret (Viola) · [Reward, value & progress models](papers/reward.md)
-- `2026-11-30` **[Robot-to-Robot VLA Transfer](https://arxiv.org/abs/2611.41730)**: Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections (Hwang et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-11-30` **[RoboVerify](https://arxiv.org/abs/2611.40769)**: A Self-Verification Framework for Agentic Robotics (Liu et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-11-30` **[Zetta-RSR](https://arxiv.org/abs/2611.41455)**: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection (Zheng et al.) · [Human corrections & DAgger](papers/hitl.md)
-- `2026-11-30` **[RANGER](https://arxiv.org/abs/2611.41562)**: Learning Socially Aware Visual Navigation Skills via Guided Exploration and Refinement (Pang et al.) · [On-policy policy gradients](papers/onpolicy.md)
-- `2026-11-30` **[SPINDLE](https://arxiv.org/abs/2611.41225)**: Real-Time Proprioceptive Correction for Execution-Robust Action-Chunked VLAs (Mohsen et al.) · [Residual, edit & steering policies](papers/residual.md)
-- `2026-11-30` **[RoboFailAtlas](https://arxiv.org/abs/2611.41560)**: Structured Reward Learning from Diverse Robot Failures (Zhao et al.) · [Reward, value & progress models](papers/reward.md)
-- `2026-11-30` **[RAAG](https://arxiv.org/abs/2611.41672)**: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience (Li et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-11-30` **[MIKU](https://arxiv.org/abs/2612.00519)**: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering (Hiratsuka et al.) · [Human corrections & DAgger](papers/hitl.md)
-- `2026-11-30` **[Slow-Feature Goal Scoring](https://arxiv.org/abs/2611.40497)** for Planning and Steering Manipulation Policies with World Models (Bui et al.) · [World models & evaluation](papers/worldmodel.md)
-- `2026-11-30` **[WB-RSI](https://arxiv.org/abs/2611.41697)**: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception (Zhang et al.) · [Test-time search & verifiers](papers/testtime.md)
-- `2026-11-30` **[RoboPSer](https://arxiv.org/abs/2611.41908)**: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement (Liu et al.) · [Sim-to-real & real-to-sim](papers/simreal.md)
-- `2026-11-30` **[ARISE](https://arxiv.org/abs/2612.00146)**: Augmented-Reality Intervention with Action Preview and Spatial Editing for Robot Policy Adaptation (Fang et al.) · [Human corrections & DAgger](papers/hitl.md)
-- `2026-11-30` **[ReCal-VLA](https://arxiv.org/abs/2611.41252)**: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing (Chang et al.) · [World models & evaluation](papers/worldmodel.md)
-- `2026-11-30` **[RAPID](https://arxiv.org/abs/2611.41658)**: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation (Song et al.) · [Human corrections & DAgger](papers/hitl.md)
-- `2026-11-30` **[Online Residual Imitation](https://arxiv.org/abs/2611.40852)**: Deploying Embodied Model with Online Residual Imitation (Guo et al.) · [Residual, edit & steering policies](papers/residual.md)
 
 ## Start here
 
@@ -262,7 +244,7 @@ Treat the policy, or a few knobs around it, as a vector. Try perturbed copies, s
 
 **Loop step:** Improve · **Built on:** Perturb, evaluate, step (random search / finite differences / ES); Reward-weighted averaging (PoWER, PI2, CEM, MPPI); Adapt the search distribution (CMA-ES); Bayesian optimization (BO)
 
-**[All 80 entries →](papers/blackbox.md)** (66 from September 2025 onward)
+**[All 88 entries →](papers/blackbox.md)** (74 from September 2025 onward)
 
 - ⭐ **[Decade of BO for control](https://arxiv.org/abs/2609.09403)** (RWTH Aachen, University of Technology Nuremberg, TU Munich, 2026-09-08) — Survey framing controller tuning as episodic policy search where a GP surrogate picks each trial; reviews 110 hardware papers and releases TuneControl. 57 of 110 use vanilla BO; sim 4-parameter cart-pole: LogEI 4310±48 vs Sobol 4647±190 (median±IQR cost, lower better). · [code](https://github.com/Data-Science-in-Mechanical-Engineering/tunecontrol)
 - ⭐ **[ENPIRE](https://arxiv.org/abs/2606.19980)** (NVIDIA, Carnegie Mellon University, UC Berkeley, 2026-06-18) — Coding agents edit training recipes, train, run real rollouts scored automatically, and keep what raises success. Pin insertion: 8 agent/robot pairs reached near-perfect success in about 40 min vs over 1.5 h with one (success counts up to 8 retries). · [code](https://github.com/NVlabs/ENPIRE)
@@ -281,7 +263,7 @@ Roll out the pretrained policy as a stochastic policy, raise the log-probability
 
 **Loop step:** Improve · **Built on:** Likelihood-ratio policy gradient; Trust region by clipping (PPO); Where the baseline comes from: critic vs group; Getting a log-prob out of an expressive policy
 
-**[All 106 entries →](papers/onpolicy.md)** (94 from September 2025 onward)
+**[All 109 entries →](papers/onpolicy.md)** (97 from September 2025 onward)
 
 - ⭐ **[ADEPT](https://arxiv.org/abs/2608.19182)** (NVIDIA; University of Michigan, 2026-08-19) — Post-trains a reposing-pretrained PPO arm-hand policy: BC-distill the actor into new observations, warm up a fresh critic with the actor frozen, then PPO at actor LR 1e-5. Sim peg insertion: 5/5 seeds reach ADR 50 vs 0/5 at LR 1e-3.
 - ⭐ **[StructRL](https://arxiv.org/abs/2608.15139)** (Fudan University; Singapore Management University; Shanghai Artificial Intelligence Laboratory, 2026-08-15) — Keeps the flow decoder deterministic and adds exploration noise only to the output action, AR(1)-correlated within a chunk with learned, group-bounded scales for position, rotation and gripper. ManiSkill pi0.5 OOD average: SFT 25.9, piRL 49.3, action-space Gaussian 65.9, StructRL 70.3.
@@ -303,7 +285,7 @@ Learn a Q-function from every transition you have (demos, human corrections, old
 
 **Loop step:** Improve · **Built on:** Bellman backups and off-policy replay; Max-entropy actor-critic (SAC) and its offline-data variant RLPD (the engine of SERL and HIL-SERL); Conservative and in-sample critics; The offline-to-online hand-off
 
-**[All 153 entries →](papers/offpolicy.md)** (100 from September 2025 onward)
+**[All 157 entries →](papers/offpolicy.md)** (104 from September 2025 onward)
 
 - ⭐ **[RAPolicy](https://arxiv.org/abs/2609.22888)** (Fudan University; Shanghai Key Laboratory of Multimodal Embodied AI; Singapore Management University, 2026-09-19) — A rollout copy of pi0.5, re-synced after each small update group, collects data while the learner trains an IQL-style chunk critic and one-step flow actor only on stored actions. Real, 4 tasks, 20 trials each: 86.3% average vs EXPO-FT 50%. · [code](https://github.com/flyfaerss/RAPolicy)
 - ⭐ **[VLA-Precision](https://arxiv.org/abs/2609.04355)** (University of Science and Technology of China; Beihang University; Zhongguancun Academy; Hefei SpinX Technology, 2026-09-03) — Post-trains pi0.5's action-expert LoRA with flow-matching BC on demos, successes and human corrections, plus ensemble-critic advantages relative to a frozen reference instead of absolute-Q maximization. 9 real chemistry-lab tasks: 98.3% vs demo-only pi0.5 67.8%, ConRFT (Octo) 7.8%. · [code](https://github.com/scy-v/VLA-Precision)
@@ -326,7 +308,7 @@ Freeze the big pretrained policy and train a small add-on with RL: one that corr
 
 **Loop step:** Improve · **Built on:** Residual policy: the base is part of the environment; Start at base performance: zero-init, bound and scale the correction; Off-policy actor-critic with prior data is what makes this fit on a real robot; Latent-noise steering: RL picks the noise, not the action
 
-**[All 174 entries →](papers/residual.md)** (165 from September 2025 onward)
+**[All 181 entries →](papers/residual.md)** (172 from September 2025 onward)
 
 - ⭐ **[PSS (Principal Steering Subspaces)](https://arxiv.org/abs/2609.33765)** (XPENG Robotics; University of Michigan, 2026-09-27) — Finds noise directions that most move a frozen generative policy's actions using finite differences at 64 states; SAC steers those directions. Sim RoboMimic Diffusion-Square, final-five-evaluation mean, one seed: 0.878 vs 0.716 for full-latent steering.
 - ⭐ **[Real-Time EXPO-FT](https://arxiv.org/abs/2609.18207)** (Stanford University, 2026-09-16) — Slow pi0.5 proposes 32 chunks from a stale observation; a fast policy adds bounded edits from the fresh one; a Q-ensemble picks one. Real, 4 dynamic tasks, 10 min online data: 12.5/30 → 29/30 (EXPO-FT w/ RTC 25/30). · [code](https://github.com/pd-perry/expo-ft)
@@ -349,7 +331,7 @@ Keep the supervised imitation loss, but decide which actions (or which demos) th
 
 **Loop step:** Improve · **Built on:** Reward- and advantage-weighted regression (RWR/AWR); Filtered BC and rejection sampling; Advantage- or return-conditioned policies; Classifier-free guidance as a policy-improvement knob
 
-**[All 109 entries →](papers/advbc.md)** (92 from September 2025 onward)
+**[All 112 entries →](papers/advbc.md)** (95 from September 2025 onward)
 
 - ⭐ **[Dissecting advantage-guided post-training](https://arxiv.org/abs/2609.28161)** (Shanghai Jiao Tong University; Xiaomi Robotics, 2026-09-23) — Ablates separately how critic-derived advantages are built, calibrated and used; n-step TD, per-value-bin normalization and soft exponential weights on the pi0.5 loss worked best. Real bimanual, 4-task mean success: SFT 0.11, source-weighted DAgger 0.45, continuous weighting 0.74.
 - ⭐ **[RoboDrop](https://arxiv.org/abs/2609.10021)** (Tsinghua University; Striding AI, 2026-09-09) — In one warm-up epoch, compares each sample's compressed gradient with one from the most similar clean validation frames, and drops conflicting episodes before re-post-training pi0.5. Real, 4 tasks, 20 rollouts each: 35.0% → 67.5% with automatic filtering.
@@ -372,7 +354,7 @@ Run the policy, let a person (or now a machine) step in where it goes wrong, and
 
 **Loop step:** Find failures → Improve · **Built on:** Compounding error (covariate shift); DAgger: label the learner's own states; Human-gated vs robot-gated takeovers; Reweighting correction data
 
-**[All 133 entries →](papers/hitl.md)** (100 from September 2025 onward)
+**[All 138 entries →](papers/hitl.md)** (105 from September 2025 onward)
 
 - ⭐ **[BlenDAgger](https://arxiv.org/abs/2609.37599)** (Carnegie Mellon University, 2026-09-29) — Keeps the policy running during corrections, blending human and policy actions per DoF group and giving the human more control when they push hard, disagree, or the policy is uncertain. Final round, real Almond Scooping: 50% vs HG-DAgger 15%.
 - ⭐ **[Skill-Space Shooting](https://arxiv.org/abs/2609.38178)** (Tsinghua University; UC Berkeley; Shanghai Qi Zhi Institute, 2026-09-29) — A learned value model halts a pi0.5-class policy when its score drops below zero; Gemini 2.5 Pro picks and checks a repair skill; successful repairs become training data. Real Coffee mean progress: 71.25% vs 46.25% with extra human demos.
@@ -395,7 +377,7 @@ Leave the policy's weights alone and spend extra compute at deployment: sample s
 
 **Loop step:** Improve at deploy time (no policy weight updates) · **Built on:** Best-of-N with a verifier (sample, score, pick); KL-regularized optimum = guidance; Offline critics that are safe to argmax over; Lookahead with a model (shooting, MPPI, MCTS)
 
-**[All 270 entries →](papers/testtime.md)** (249 from September 2025 onward)
+**[All 281 entries →](papers/testtime.md)** (260 from September 2025 onward)
 
 - ⭐ **[PreferenceFlow](https://arxiv.org/abs/2609.36872)** (Westlake University, 2026-09-29) — Pairs each human takeover window with a frozen pi0.5 chunk from the same state, trains a small Bradley-Terry scorer on the pairs, and uses it to guide sampling. Four real Franka insertion tasks: 90.5% vs frozen 69.0%, intervention BC 84.5%.
 - ⭐ **[SeeQ](https://arxiv.org/abs/2609.22085)** (Carnegie Mellon University, 2026-09-18) — Trains a critic that only values finishing the active subtask (reward at subtask end, no bootstrapping across boundaries) and reranks 8 samples from a frozen pi0.5 with it. Real bimanual, 24 trials per task: 35.4% → 66.7% average. · [code](https://github.com/saksham002/generalist-value-functions)
@@ -418,7 +400,7 @@ These methods leave the policy alone and build the score it climbs against: a le
 
 **Loop step:** Measure → Find failures · **Built on:** Success classifier as reward; Progress from time (time-as-label); Preference and ranking rewards (Bradley-Terry); Potential-based shaping
 
-**[All 124 entries →](papers/reward.md)** (97 from September 2025 onward)
+**[All 128 entries →](papers/reward.md)** (101 from September 2025 onward)
 
 - ⭐ **[Dyna: reward model as failure detector](https://www.youtube.com/watch?v=Sjfz1TqxzEs)** (Dyna Robotics, 2026-09-24) — A learned video progress model monitors deployment: progress dips flag errors and steer targeted recovery-data collection and retraining. Dyna-1 napkin folding: 99.4% success over a 24-hour run; Dyna says conventional pipelines stall near 80% (talk, no paper).
 - ⭐ **[RynnValue](https://arxiv.org/abs/2608.09853)** (DAMO Academy, Hupan Lab, 2026-08-10) — Predicts seconds until task completion from an instruction and a few frames, trained on over 7,000 hours of video with no preference labels. As reward for real online DSRL on frozen pi0.5: 72.5% vs Robometer 52.5%, sparse 48.8%. · [code](https://github.com/alibaba-damo-academy/RynnValue)
@@ -441,7 +423,7 @@ Build a stand-in for the real robot, either a learned video or latent world mode
 
 **Loop step:** Deploy → Measure · **Built on:** Dyna: learn a model, then practice inside it; Latent imagination (PlaNet/Dreamer); Monte Carlo policy evaluation in a stand-in world; Model exploitation and compounding error
 
-**[All 142 entries →](papers/worldmodel.md)** (131 from September 2025 onward)
+**[All 150 entries →](papers/worldmodel.md)** (139 from September 2025 onward)
 
 - ⭐ **[WorldSample](https://arxiv.org/abs/2607.02431)** (Nanyang Technological University; Tsinghua University; Central South University; Beijing University of Posts and Telecommunications, 2026-07-02) — Adds a Dyna-like stream to real-robot SAC/RLPD: jittered actions are rendered by a post-trained Cosmos-Predict2.5 model, reward-labeled, and gated into the critic loss. Real robot, 5 tasks: 82% in 64 min vs HIL-SERL 56% in 83 min.
 - ⭐ **[RoboWorld](https://arxiv.org/abs/2607.01060)** (KAIST; Config, 2026-07-01) — Converts Wan2.1-T2V-1.3B into a causal, KV-cached, 4-step autoregressive video model on DROID, trained with Step Forcing to limit drift, and scores rollouts with GPT-4o. Across 8 VLAs (4,186 rollouts): Pearson r = 0.989 with the real RoboArena leaderboard.
@@ -464,7 +446,7 @@ Uses a simulator, often a scanned or generated copy of the real scene, as a safe
 
 **Loop step:** Deploy → Improve · **Built on:** Domain randomization; Real-to-sim: digital twins and cousins; BC-anchored sim RL (sim-real co-training); Sim-to-online RL on the real robot
 
-**[All 76 entries →](papers/simreal.md)** (65 from September 2025 onward)
+**[All 80 entries →](papers/simreal.md)** (69 from September 2025 onward)
 
 - ⭐ **[F4R](https://arxiv.org/abs/2609.35575)** (Nanyang Technological University; Xi'an Jiaotong University; Dexmal, 2026-09-28) — A VLM diagnoses real pi0.5 failures, the scene is rebuilt in Isaac Sim, and the policy is co-trained on failure-conditioned sim data, then PPO-refined and redeployed. Real OOD success: 26.25% → 90.0%, vs 71.25% for budget-matched Targeted BC.
 - ⭐ **[DLS (Where Success Breaks)](https://arxiv.org/abs/2609.06114)** (Show Lab, National University of Singapore, 2026-09-05) — Finds pi0/pi0.5 failures in parallel digital twins, turns hand-defined task phases into a dense potential, and applies a critic-free contrastive velocity loss plus a real-demo SFT anchor. pi0.5, 3 real tasks, ID/Unseen: 84.4/72.2 vs PPO 81.1/67.8, 100-demo SFT 78.9/54.4.
@@ -505,7 +487,7 @@ Not robot-manipulation papers: scaling laws for value functions and RL compute, 
 
 **Loop step:** Background for every step · **Built on:** Everything in Foundations
 
-**[All 120 entries →](papers/generalrl.md)** (100 from September 2025 onward)
+**[All 125 entries →](papers/generalrl.md)** (105 from September 2025 onward)
 
 *No ⭐ picks in this family yet; the full list is linked above.*
 
@@ -635,6 +617,7 @@ Not robot-manipulation papers: scaling laws for value functions and RL compute, 
 - **[Open X-Embodiment: Robotic Learning Datasets and RT-X Models](https://arxiv.org/abs/2310.08864)** (Open X-Embodiment Collaboration) — Unified dataset from 22 robots across 21 institutions (527 skills, 160,266 tasks); RT-X models trained on it show positive cross-embodiment transfer. Common pretraining corpus for generalist policies.
 - **[PhAIL: Real-Robot Policy Benchmarking from First Principles](https://arxiv.org/abs/2612.16633)** — Real-robot benchmarking with an L2-regularized additive log-odds model separating policy capability from task and session effects, plus an active scheduler; 3,800 physical trials on 289 DROID tasks; simulator leaderboards correlate weakly with physical rankings (Kendall tau = 0.42-0.50).
 - **[REBOOT: From Failure to Recovery - A Dataset and Benchmark for Precision Assembly](https://arxiv.org/abs/2609.22591)** — 2,160 demonstrations over 18 precision-assembly tasks pairing failures with expert recovery trajectories; five-phase completion metrics benchmark transformer, diffusion and pi0-FAST policies beyond binary success.
+- **[REPEAT](https://arxiv.org/abs/2612.30665)** — Five self-resetting real-world manipulation tasks with programmatic success detection for thousands of unattended policy trials; benchmarks π0.5 and collects 700 autonomous rollouts for online RL fine-tuning on Cube in Hole.
 - **[REVERSAL-BENCH: A Reversibility Axis and Reset Oracle for Measuring the Reset-Free RL Cliff](https://arxiv.org/abs/2609.17745)** — Benchmark with a reversibility parameter rho in [0,1] and reset oracle over eight manipulation tasks in five physics engines; reset-free agents hit a cliff, episodic agents keep learning.
 - **[RLBench](https://github.com/stepjam/RLBench)** (Imperial College London) — A large-scale robot learning benchmark and learning environment.
 - **[RLE-Bench: A Qualifying Exam for Coding Agents as Robot Learning Engineers](https://arxiv.org/abs/2609.34210)** — Benchmark scoring coding agents on four robotics workflows (interactive control, policy learning, perception/estimation, mechanical design), aggregated into an RLE Index with per-workflow capability profiles.
@@ -654,6 +637,7 @@ Not robot-manipulation papers: scaling laws for value functions and RL compute, 
 - **[RoboMIND 2.0: A Multimodal, Bimanual Mobile Manipulation Dataset for Generalizable Embodied Intelligence](https://arxiv.org/abs/2512.24653)** — 310K+ dual-arm trajectories, 739 tasks, six embodiments, plus tactile, mobile and digital-twin sim data; includes MIND-2 dual-system VLM/VLA optimized with offline RL.
 - **[RoboPhys-3D: A Comprehensive Embodied World Model Evaluation via 3D Reconstruction](https://arxiv.org/abs/2608.28718)** — 3D-reconstruction-grounded benchmark for embodied world models on RoboTwin 2.0: 50 tasks, 5,000 episodes, 25,000 multi-view videos, 50 metrics; its task-aligned RoboPhyscore agrees with human evaluation (Pearson r=0.9761).
 - **[RoboRecover: Benchmarking Robot Policy Recovery under Execution Deviations](https://arxiv.org/abs/2609.28952)** — Benchmark of 2,000 off-nominal intermediate-state scenarios (1,000 each on RoboTwin and LIBERO, 800/200 train/test); shows initial-state success does not determine recovery performance.
+- **[RoboRSIBench](https://arxiv.org/abs/2612.25122)** — 30 simulated dynamic and mobile manipulation tasks in a three-tier skill-dependency graph, with a practice-then-exam protocol that separates transferable self-improvement of embodied agents from single-task overfitting.
 - **[RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench](https://arxiv.org/abs/2612.09980)** — Bimanual benchmark whose simulator is a calibrated real-to-sim shadow of a real dual-arm workbench, with wall-clock-aligned scoring; real and simulated success correlate at r=0.98 across six policies on nine tasks.
 - **[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352)** — Robot-use agents work ten consecutive simulated workdays in six workplaces with stateful user simulators, testing cross-day self-improvement through workspace notes and control code; cross-day memory adds 13.2% across model tiers.
 - **[RobotArena∞ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring](https://arxiv.org/abs/2612.15479)** — Builds interactive 3D digital twins from one image of a real scene and has a coding agent compile tasks into deterministic milestone programs over simulator state; these evaluators align more closely with human judgment than VLM scoring.
@@ -971,7 +955,7 @@ Design contract: [docs/DESIGN.md](docs/DESIGN.md) · course plan: [docs/research
 
 ## How this list is made
 
-The first version (September 2026) came from an agent-assisted literature sweep: many search angles plus rounds of gap-finding (arXiv month by month, citation mining, company blogs and talks). Of the 1518 papers and posts, 912 are marked `checked` or `corrected` in the catalog, and 606 are marked `read-once`; these are recorded review statuses, not independent replication. The 242 resources are also listed from source pages. `tools/arxiv_meta.py` checks every arXiv link in the paper list and its first-version date against the arXiv API and flags titles that do not match, and `tools/check_links.py` checks the non-arXiv links. The workflow for weekly updates is documented in [docs/maintenance/weekly-sweep.md](docs/maintenance/weekly-sweep.md).
+The first version (September 2026) came from an agent-assisted literature sweep: many search angles plus rounds of gap-finding (arXiv month by month, citation mining, company blogs and talks). Of the 1580 papers and posts, 912 are marked `checked` or `corrected` in the catalog, and 668 are marked `read-once`; these are recorded review statuses, not independent replication. The 244 resources are also listed from source pages. `tools/arxiv_meta.py` checks every arXiv link in the paper list and its first-version date against the arXiv API and flags titles that do not match, and `tools/check_links.py` checks the non-arXiv links. The workflow for weekly updates is documented in [docs/maintenance/weekly-sweep.md](docs/maintenance/weekly-sweep.md).
 
 Numbers are as reported by the authors. Some are bar-chart readings or estimates from small trial counts, and industry numbers are self-reported. Check the paper before citing a number. Research and drafting were assisted by Claude (Anthropic), which also helped write the lastmile code and chapter notes. Codex (OpenAI) was also used for source checks and fixes.
 

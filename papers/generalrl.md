@@ -11,11 +11,16 @@ Not robot-manipulation papers: scaling laws for value functions and RL compute, 
 - **Use it when:** Read these when you are choosing an algorithm family or a compute budget, or when a robot paper cites an idea from language-model RL and you want the original.
 - **What changed in 2025–26:** RL for language models and RL for robot policies increasingly share a toolkit in 2025-26: critic-free group baselines, KL-anchored fine-tuning from a pretrained model, learned verifiers, and spending compute at test time. Real-robot work still leans heavily on off-policy critics (SAC or TD3 with RLPD-style demo mixing), which language-model RL rarely uses.
 
-**120 entries**, newest first. ⭐ marks must-know work.
+**125 entries**, newest first. ⭐ marks must-know work.
 
 
 ## December 2026
 
+- **[REINFORCE-K](https://arxiv.org/abs/2612.27713)** (Hu et al., 2026-12-17) — Asynchronous LLM RL with unclipped importance sampling plus a forward-KL penalty toward the token probabilities the rollout engine recorded, which bounds importance-weight variance; trains stably where token caps and masks collapse, and stays stable at larger policy lags.
+- **[Corrected Self-Distillation (CSD)](https://arxiv.org/abs/2612.29249)** (Chen et al., 2026-12-17) — Closed-loop post-training of flow-matching driving policies with Flow-GRPO and with self-distillation on the policy's own plans repaired against scene geometry; in AlpaSim it raises Alpamayo 2 Edge's distance per incident by 2.6x with under 3% of the BC compute budget.
+- **[Fidelity-Resolution Principle](https://arxiv.org/abs/2612.24328)** (Ettorre et al., 2026-12-15) — Controlled MDPs varying value-estimator fidelity at the resolution of credit assignment: at transition-value fidelity 0.05, localized credit is worse than critic-free outcome-level training in all eight environments, and the best GAE λ shifts coarser as fidelity drops.
+- **[Drift and Distance](https://arxiv.org/abs/2612.21267)** (Liu et al., 2026-12-14) — Stale-data LLM RL on Qwen3.5 0.8B and 4B, varying staleness, batch size and learning rate: score centering is needed to avoid collapse but still fails with small batches and stale data, where truncated or masked importance sampling does not help.
+- **[Entropy ledger (WISE)](https://arxiv.org/abs/2612.19194)** (Li, 2026-12-10) — Splits the monitored entropy change in policy-gradient LLM training into within-state and state-selection terms; selection carries over 90% of the entropy drop in the first 100 steps, and a controller built on the split removes entropy explosions.
 - **[FlowRDM](https://arxiv.org/abs/2612.16508)** (Feng et al., 2026-12-10) — Post-trains flow models by matching samples to their reward-weighted distribution in feature space, comparing actions sampled at the same visited state in control; improves a closed-loop driving policy's distance per at-fault event by 45.5% over the base.
 - **[PAC](https://arxiv.org/abs/2612.10857)** (Shan et al., 2026-12-07) — PPO critic trained with a pretraining-aligned binary cross-entropy objective and proximal online regularization that reduces to value-space smoothing, scaling from 0.6B to 32B; up to 3.7x higher sample efficiency than GRPO on multi-turn search.
 - **[VBCDP](https://arxiv.org/abs/2612.06512)** (Wang, 2026-12-03) — Online RL for generative policies as a change of measure from an offline reference process, learning value and drift from scalar critic values via a quadratic BSDE; mean gains of 13.5%-63.2% over matched frozen references on six DeepMind Control tasks.
