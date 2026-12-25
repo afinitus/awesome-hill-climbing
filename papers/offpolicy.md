@@ -11,11 +11,12 @@ Learn a Q-function from every transition you have (demos, human corrections, old
 - **Use it when:** Use this family when you already have a decent policy (roughly 40-80% on one task), each real episode is expensive, and you can get a binary success signal. Off-policy RL reuses every demo, correction and failed rollout, so it usually needs far fewer robot minutes than on-policy PPO/GRPO.
 - **What changed in 2025–26:** The target policy changed: the 2023-24 lineage (RLPD, SERL, HIL-SERL) trained small task-specific SAC policies, while 2026 work wraps the same off-policy machinery around pretrained flow VLAs such as pi0.5 and pi0.6 (EXPO-FT, RL Token, ALOE, LWD, RAPolicy). Critics increasingly score whole action chunks, following Q-chunking (Jul 2025), and follow-ups such as DQC, AQC and ACH decide how long to commit to a chunk. Other work questions how much offline critic pretraining and offline-data replay really help (WSRL, Three Regimes), and the human-in-the-loop HIL-SERL loop is being automated or scaled: AutoSERL replaces the live intervener with a one-demo scripted corrector, and LWD runs the loop on a 16-robot fleet.
 
-**157 entries**, newest first. ⭐ marks must-know work.
+**158 entries**, newest first. ⭐ marks must-know work.
 
 
 ## December 2026
 
+- **[NQA](https://arxiv.org/abs/2612.35966)** (Lee et al., 2026-12-21) — Offline-to-online RL for straight-flow policies: adjoint matching carries critic gradients along straight flow trajectories, and noise-conditioned Q-chunking estimates optimistic values; reports an average success rate above 90% on OGBench humanoidmaze-giant-navigate.
 - **[FQC](https://arxiv.org/abs/2612.30343)** (Zhu et al., 2026-12-18) — Q-chunking with a slow action part committed for the full chunk, a fast part re-planned halfway, and one critic per part ranking candidates; versus a single ranking critic, online fine-tuning on DexJoCo improves pooled success from 0.231 to 0.327.
 - **[SFEdit](https://arxiv.org/abs/2612.29330)** (Guo et al., 2026-12-17) — Online RL for flow policies deriving both a value tilt of the flow and a proximal edit of its samples from one objective; nearly triples a frozen π0.5's success on two real tasks within 45 minutes of online training.
 - **[GigaBrain-R0](https://arxiv.org/abs/2612.26856)** (Team et al., 2026-12-16) — Online RL updates a lightweight actor-critic on a frozen VLA, supervised by a human or a GPT-6 Astra agent that judges outcomes and resets scenes; on five real tasks, runs first reach 10 trailing successes between episodes 27 and 49.
